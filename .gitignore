@@ -1,0 +1,37 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Downloaded media files (keep repository lightweight)
+downloads/*.mp4
+downloads/*.m4a
+downloads/.tmp/
+*.mp4
+*.m4a
+.tmp/
+
+# Browser & driver artifacts
+ms-playwright/
+.cache/
+chromedriver.exe
+chromedriver-win64/
+
+# IDE & OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
